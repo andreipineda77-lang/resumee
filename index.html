@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> ANDREI RESUME </title>
+        <style>
+            body {
+                font-family: 'Times New Roman', Times, serif;
+                background-color: #eff2f5;
+                color: #000000;
+                margin: 0;
+                padding: 20px;
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+                min-height: 100vh;
+            }
+            .container {
+                width: 90%;
+                max-width: 800px;
+                margin: 20px auto;
+                border: 1px solid black;
+                padding: 30px;
+                background-color: white;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                position: relative;
+                overflow: auto;
+            }
+            .photo {
+                width: 150px;
+                float: right;
+                margin: 0 0 20px 30px;
+                text-align: center;
+            }
+            .photo img {
+                width: 150px;
+                height: 150px;
+                border: 1px solid black;
+                border-radius: 4px;
+                object-fit: cover;
+            }
+            .content {
+                text-align: left;
+                width: 100%;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            h1{
+                margin-bottom: 10px;
+                text-align: left;
+                width: 100%;
+            }
+            hr {
+                border: 1px solid black;
+                width: 100%;
+                margin: 20px auto;
+            }
+            p {
+                margin: 8px 0;
+                text-align: left;
+                width: 100%;
+            }
+            .skills-section {
+                text-align: left;
+                width: 100%;
+            }
+            .skills-list {
+                display: inline-block;
+                text-align: left;
+                margin: 0 auto;
+                padding: 0;
+            }
+            .skills-list li {
+                margin-bottom: 5px;
+            }
+            .education-section {
+                text-align: left;
+                width: 100%;
+            }
+            .education-item {
+                text-align: left;
+                margin: 10px 0;
+            }
+        </style>
+        <script>
+            // Add console log when page loads
+            console.log("Resume page loaded successfully!");
+            console.log("Applicant: PINEDA, ANDREI C.");
+            console.log("University: Pampanga State Agricultural University");
+            console.log("Year: 2024-2026");
+            
+            // Additional console log after content loads
+            window.addEventListener('DOMContentLoaded', (event) => {
+                console.log("Resume content loaded in the DOM");
+            });
+        </script>
+    </head> 
+    <body>
+        <div class="container">
+            <div class="photo">
+                <img src="download.jpg" alt="My Picture">
+            </div>
+            
+            <div class="content">
+                <h1>Andrei Cruz Pineda</h1>
+                <p>Email: Andreipineda77@gmail.com</p>
+                <p>Phone: 09610986026</p>
+                <p>Address: San Nicolas 1st (pob), Magalang, Pampanga</p>
+
+                <hr>
+
+                <h3>OBJECTIVE</h3>
+                <p>As a beginner programmer, I'm looking to learn and gain new experience in WEB DEVELOPMENT as a 2nd year student.</p>
+                
+                <hr>
+
+                <div class="skills-section">
+                    <h3>KNOWLEDGE AND SKILLS  </h3>
+                    <ul class="skills-list">
+                        <li>Basic HTML</li>
+                        <li>Basic CSS</li>
+                        <li>Basic JAVA SCRIPT</li>
+                    </ul>
+                </div>
+
+                <hr>
+
+                <div class="education-section">
+                    <h3>EDUCATIONAL BACKGROUND</h3>
+                    <div class="education-item">
+                      <p><strong>COLLEGE</strong></p>
+                        <p>PAMPANGA STATE AGRICULTURAL UNIVERSITY</p>
+                        <p>BS Information Technology</p>
+                        <p>(2024-2026)</p> <br>
+                        <p><strong>SENIOR HIGH SCHOOL</strong></p>
+                        <p>FRANCISCO G. NEPOMUCENO MEMORIAL HIGH SCHOOL</p>
+                        <p>Computer System Servicing</p>
+                        <p>(2022-2024)</p>
+                        <hr>
+                        <h3>CHARACTER REFERENCE</h3>
+                        <p>Mr. Lynard Tabilin</p>
+                        <p>Web Developer</p>
+                        <p>09061714508</p>
+
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
